@@ -40,3 +40,6 @@ put the following contents at the end:
 
 So each page marked `hasMap=ture` would has `mapclay.js` loaded after DOM parsed.
 And you get map in your pages.
+
+[hugo]:         https://gohugo.io/
+[render hook]:  https://gohugo.io/templates/render-hooks/
