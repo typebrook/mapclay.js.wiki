@@ -1,6 +1,6 @@
 ## bookmarklet
 
-<pre>
+<pre class="map">
 center: [121, 24]
 </pre>
 
