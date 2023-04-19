@@ -1,4 +1,10 @@
-### hugo
+## bookmarklet
+
+<pre>
+center: [121, 24]
+</pre>
+
+## hugo
 
 [hugo][] is a popular static site generator. Write markdown files, 
 then you get well-organized web pages. Just a little tweak, then you can write 
