@@ -1,7 +1,7 @@
 ### hugo
 
 [hugo][] is a popular static site generator. Write markdown files, 
-then you get well-organized web pages. Just a little tweak, you can write 
+then you get well-organized web pages. Just a little tweak, then you can write 
 configuration in Code Blocks and get map quickly in generated pages.
 
 Put a [render hook][] file called `render-codeblock-map.html` into `layouts/_default/_markup/`
@@ -39,7 +39,7 @@ put the following contents at the end:
 ```
 
 So each page marked `hasMap=ture` would has `mapclay.js` loaded after DOM parsed.
-And you get map in your pages.
+Then you'll have rendered map in generated pages.
 
 [hugo]:         https://gohugo.io/
 [render hook]:  https://gohugo.io/templates/render-hooks/
