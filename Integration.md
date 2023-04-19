@@ -4,6 +4,10 @@
 center: [121, 24]
 </pre>
 
+```map
+center: [121, 24]
+```
+
 ## hugo
 
 [hugo][] is a popular static site generator. Write markdown files, 
