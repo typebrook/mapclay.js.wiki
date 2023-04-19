@@ -1,5 +1,3 @@
-## How it works?
-
 `mapclay.js` only do several things:
 
 1. Use CSS selector (`.map` by default) to get elements about map rendering.
@@ -48,6 +46,8 @@ flowchart
   end
 ```
 
-By default, `mapclay.js` comes with three preinstalled **Renderer** JS [classes][]: 
+By default, `mapclay.js` comes with three pre-installed **Renderer** JS [classes][]: 
 `openlayers`, `maplibre` and `leaflet`.
 Of course each of them use map library with the same name.
+
+[classes]:      https://github.com/typebrook/mapclay.js/tree/master/js/
